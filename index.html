@@ -3978,7 +3978,7 @@ VIEW.lainnya = () => {
     <div class="row"><button class="btn ${data.suara ? '' : 'alt'} slim" data-act="suara">${data.suara ? '🔊 Suara menyala' : '🔇 Suara mati'}</button></div></div>
   <div class="card"><b>Aktivasi</b><p class="small" style="margin:4px 0 8px">${aktif() ? `✅ Aktif untuk ${esc(data.act.id)}. ${lisensi().selamanya ? 'Berlaku tanpa batas waktu.' : `Berlaku sampai ${lisensi().sampai}.`}` : lisensi().habis ? `⏳ Lisensi berakhir pada ${lisensi().sampai}. Hanya meridian Paru dan Usus Besar yang terbuka.` : 'Belum aktif: hanya meridian Paru dan Usus Besar yang terbuka.'}</p>
     ${aktif() ? '' : `<button class="btn slim" data-act="aktivasi">${lisensi().habis ? 'Perpanjang' : 'Aktifkan'}</button>`}</div>
-  <p class="small" style="text-align:center">MeridianKu oleh Dokter Faiz · 409 titik (361 titik 14 meridian + 48 titik ekstra WHO)</p>` + navBawah();
+  <p class="small" style="text-align:center">MeridianKu collab drfaiz.id · 409 titik (361 titik 14 meridian + 48 titik ekstra WHO)</p>` + navBawah();
 };
 
 /* ---------- lembar informasi ---------- */
